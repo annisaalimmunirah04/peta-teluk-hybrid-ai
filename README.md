@@ -26,11 +26,14 @@ Sistem ini mengintegrasikan dua pendekatan kecerdasan buatan untuk pengelolaan p
    streamlit run app.py
    ```
 
+**Demo Aplikasi Live:** [https://peta-teluk-kendari.streamlit.app/](https://peta-teluk-kendari.streamlit.app/)
+
 ## Sumber Data, Lisensi, dan Etika (UU PDP)
 - **Sumber Data:** Data primer dikumpulkan melalui survei lapangan tahun 2026 (5 kecamatan terdekat) dan observasi digital melalui Google Street View (6 kecamatan lainnya), dipadukan dengan koordinat publik 22 TPS resmi DLHK Kota Kendari.
 - **Lisensi:** Data dan kode dirilis untuk keperluan akademik dan non-komersial.
 - **Kepatuhan Privasi:** Sesuai UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP), dataset ini tidak memuat identitas individu, wajah, maupun pelat nomor kendaraan, hanya koordinat fasilitas publik dan karakteristik fisik lingkungan.
 - **Keterkaitan SDGs:** Mendukung **SDG 11 (Target 11.6)** dan **SDG 12 (Target 12.5)**.
+
 
 ## Pernyataan Penggunaan AI
 Ringkasan penggunaan alat AI dalam pengembangan proyek ini tercantum lengkap pada berkas [`PERNYATAAN_PENGGUNAAN_AI.md`](./PERNYATAAN_PENGGUNAAN_AI.md).
