@@ -101,17 +101,16 @@ st.markdown(
             color: #b7d7cc !important;
             font-size: 0.8rem !important;
         }
-        section[data-testid="stSidebar"] div[data-baseweb="select"] > div {
-         background-color: #f4f9f7 !important;
-         border-color: #2c5e52 !important;
-         border-radius: 10px !important;
+        section[data-testid="stSidebar"] [data-testid="stSelectbox"] > div,
+        section[data-testid="stSidebar"] [data-testid="stSelectbox"] > div *,
+        section[data-testid="stSidebar"] .stSelectbox > div,
+        section[data-testid="stSidebar"] .stSelectbox > div *,
+        section[data-testid="stSidebar"] [data-baseweb="select"] * {
+            color: #102a24 !important;
+            -webkit-text-fill-color: #102a24 !important;
+            fill: #102a24 !important;
+            font-weight: 600 !important;
         }
-        section[data-testid="stSidebar"] div[data-baseweb="select"] * {
-         color: #102a24 !important;
-         -webkit-text-fill-color: #102a24 !important;
-         fill: #102a24 !important;
-         font-weight: 600 !important;
-        }  
 
         /* Profil Pengguna di Atas Sidebar */
         .sb-profile {
@@ -197,10 +196,15 @@ st.markdown(
             border-radius: 12px !important;
             padding: 0.2rem 0.4rem;
         }
-        section[data-testid="stSidebar"] details summary p {
-            color: #e2f5ee !important;
+        section[data-testid="stSidebar"] details summary,
+        section[data-testid="stSidebar"] details summary *,
+        section[data-testid="stSidebar"] [data-testid="stExpander"] summary,
+        section[data-testid="stSidebar"] [data-testid="stExpander"] summary * {
+            color: #102a24 !important;
+            -webkit-text-fill-color: #102a24 !important;
+            fill: #102a24 !important;
             font-size: 0.82rem !important;
-            font-weight: 600 !important;
+            font-weight: 700 !important;
         }
 
         /* ================= TOP BAR PUTIH BERSIH (REFERENSI) ================= */
