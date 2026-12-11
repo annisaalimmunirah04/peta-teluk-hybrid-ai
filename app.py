@@ -102,14 +102,16 @@ st.markdown(
             font-size: 0.8rem !important;
         }
         section[data-testid="stSidebar"] div[data-baseweb="select"] > div {
-            background-color: #1d443b !important;
-            border-color: #2c5e52 !important;
-            color: #ffffff !important;
-            border-radius: 10px !important;
+         background-color: #f4f9f7 !important;
+         border-color: #2c5e52 !important;
+         border-radius: 10px !important;
         }
-        section[data-testid="stSidebar"] div[data-baseweb="select"] span {
-            color: #ffffff !important;
-        }
+        section[data-testid="stSidebar"] div[data-baseweb="select"] * {
+         color: #102a24 !important;
+         -webkit-text-fill-color: #102a24 !important;
+         fill: #102a24 !important;
+         font-weight: 600 !important;
+        }  
 
         /* Profil Pengguna di Atas Sidebar */
         .sb-profile {
