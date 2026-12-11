@@ -1,6 +1,6 @@
 # PETA TELUK — Pemetaan Titik Sampah Liar & Optimasi Rute Armada DLHK Kendari
 
-Proyek Final (UAS) Mata Kuliah **Kecerdasan Buatan** — Teknik Informatika, Universitas Halu Oleo.  
+Proyek Final (UAS) Mata Kuliah **Kecerdasan Buatan** - Teknik Informatika, Universitas Halu Oleo.  
 **Pengembang:** Annisa Alimmunirah (NIM E1E125034)
 
 ## Deskripsi Sistem (Hybrid AI)
