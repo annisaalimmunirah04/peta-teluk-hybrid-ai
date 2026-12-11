@@ -1,0 +1,83 @@
+id,Kecamatan,Lokasi,Latitude,Longitude,jenis_lahan,lebar_jalan,dekat_Pemukiman,papan_larangan,penerangan,akses_truk,jarak_tps_m,sumber_data,label
+T001,Kambu,Jl.Lasitarda,-4.008309,122.531295,Pinggir Jalan,Lebar,Ya,Tidak,Gelap,Ya,609.09,Lapangan,1
+T002,Kambu,Jl.Lasitarda,-4.0065,122.53047,Pinggir Jalan,Lebar,Ya,Tidak,Gelap,Ya,806.55,Lapangan,1
+T003,Kambu,Lorong Maaleo,-4.001147,122.528893,Pinggir Jalan,Lebar,Ya,Tidak,Terang,Ya,1415.23,Lapangan,1
+T004,Kambu,Jl.Jend Ah Nasution,-4.001567,122.531504,Komersial,Lebar,Ya,Tidak,Terang,Ya,1357.95,Lapangan,1
+T005,Kambu,Jl Malaka,-3.997205,122.533537,Komersial,Lebar,Tidak,Tidak,Gelap,Ya,1867.14,Lapangan,0
+T006,Kambu,Jl.Z.a. Sugianto No.77,-3.987956,122.534078,Komersial,Lebar,Tidak,Tidak,Gelap,Ya,1523.95,Lapangan,0
+T007,Kambu,Jl.Prof Abdurrauf Tarimana,-4.01635,122.530427,Komersial,Lebar,Ya,Tidak,Kurang,Ya,290.24,Lapangan,0
+T008,Kambu,Lorong Pelangi,-4.00839,122.51475,Komersial,Lebar,Ya,Tidak,Terang,Ya,1190.13,Lapangan,0
+T009,Poasia,Anduonohu,-3.998714,122.533856,Komersial,Lebar,Tidak,Tidak,Kurang,Ya,1709.02,Lapangan,0
+T010,Poasia,Anduonohu,-4.000075,122.540891,Komersial,Lebar,Tidak,Tidak,Gelap,Ya,1524.16,Lapangan,1
+T011,Poasia,Anduonohu,-3.99962,122.540803,Komersial,Lebar,Tidak,Tidak,Gelap,Ya,1535.84,Lapangan,1
+T012,Poasia,Jl.Bunggasi,-3.998679,122.548651,Lahan Kosong,Lebar,Ya,Tidak,Kurang,Ya,689.23,Lapangan,1
+T013,Poasia,Jl.Kijang,-4.003214,122.549095,Pinggir Jalan,Lebar,Ya,Tidak,Kurang,Ya,690.39,Lapangan,0
+T014,Poasia,Jl.Kijang,-4.005553,122.549288,Pemukiman,Lebar,Ya,Tidak,Kurang,Ya,826.36,Lapangan,1
+T015,Poasia,Jl.Kijang,-4.006013,122.549246,Pemukiman,Lebar,Ya,Tidak,Kurang,Ya,866.01,Lapangan,1
+T016,Poasia,Jl.Kijang,-4.008197,122.549578,Pemukiman,Lebar,Ya,Tidak,Kurang,Ya,1034.89,Lapangan,1
+T017,Poasia,Jl. Panglima,-4.017712,122.550664,Pemukiman,Lebar,Ya,Tidak,Kurang,Ya,1977.69,Lapangan,0
+T018,Poasia,Jl.Jambu,-4.011917,122.559309,Pemukiman,Lebar,Ya,Tidak,Kurang,Ya,1384.81,Lapangan,0
+T019,Poasia,Jl. Jambu,-4.017423,122.559949,Pemukiman,Lebar,Ya,Tidak,Kurang,Ya,1985.77,Lapangan,0
+T020,Poasia,Jl.Jambu,-4.017078,122.55989,Pemukiman,Lebar,Ya,Tidak,Gelap,Ya,1947.2,Lapangan,0
+T021,Poasia,Jl.Banteng,-4.012333,122.549891,Pinggir Jalan,Lebar,Ya,Tidak,Kurang,Ya,1430.1,Lapangan,0
+T022,Poasia,Anduonohu,-4.015593,122.541222,Pinggir Jalan,Lebar,Ya,Tidak,Terang,Ya,1188.55,Lapangan,1
+T023,Kadia,Jl.Brigjen. M.Yoenoes,-3.985279,122.520042,Pinggir Jalan,Lebar,Ya,Tidak,Terang,Ya,488.31,Lapangan,0
+T024,Kadia,Jl.Kol.H.Abd.Hamid,-3.983046,122.516395,Lahan Kosong,Lebar,Ya,Tidak,Gelap,Ya,652.89,Lapangan,0
+T025,Kadia,Jl. Kalenggo,-3.98754,122.514334,Pemukiman,Lebar,Ya,Tidak,Terang,Ya,1096.04,Lapangan,1
+T026,Kadia,Jl. Sao sao,-3.990114,122.509466,Pemukiman,Lebar,Ya,Tidak,Kurang,Ya,937.48,Lapangan,1
+T027,Puuwatu,Watulondo,-3.976823,122.475666,Lahan Kosong,Lebar,Tidak,Tidak,Gelap,Ya,1431.26,Lapangan,0
+T028,Puuwatu,Jl. Pattimura,-3.965808,122.479841,Pinggir Jalan,Lebar,Ya,Tidak,Kurang,Ya,600,Lapangan,1
+T029,Puuwatu,Jl. Gn. Merpati,-3.96052,122.498506,Pinggir Jalan,Lebar,Ya,Tidak,Kurang,Ya,1633.19,Lapangan,0
+T030,Puuwatu,Punggolaka,-3.95976,122.49954,Lahan Kosong,Lebar,Ya,Ya,Gelap,Ya,1773.11,Lapangan,1
+T031,Mandonga,Jl Tapak Kuda,-3.974275,122.525911,Lahan Kosong,Lebar,Tidak,Tidak,Kurang,Ya,351.25,Lapangan,1
+T032,Mandonga,Korumba,-3.971138,122.52731,Pinggir Jalan,Lebar,Tidak,Tidak,Kurang,Ya,112.61,Lapangan,0
+T033,Mandonga,Jl Suprapto,-3.960786,122.51362,Pinggir Jalan,Lebar,Ya,Tidak,Kurang,Ya,1203.86,Lapangan,0
+T034,Mandonga,Jl Suprapto,-3.961057,122.51185,Pinggir Jalan,Lebar,Tidak,Tidak,Kurang,Ya,1267,Lapangan,1
+T035,Kendari,Jl. Ra. Kartini,-3.973457827,122.5927357,Pemukiman,Lebar,Ya,Tidak,Kurang,Ya,615.89,Digital,1
+T036,Kendari,Jl. Jendral Sudirman,-3.97056373,122.5880239,Pemukiman,Lebar,Ya,Tidak,Kurang,Ya,57.89,Digital,1
+T037,Kendari,Jl. Sukowati,-3.97293335,122.5852202,Pinggir Jalan,Lebar,Ya,Tidak,Terang,Ya,463.16,Digital,0
+T038,Kendari,Jl. DR. Moh. Hatta,-3.968548256,122.5733536,Komersial,Lebar,Ya,Tidak,Kurang,Ya,771.72,Digital,1
+T039,Kendari,Jl. Bunga Melati,-3.9628998,122.54,Pinggir Jalan,Sedang,Ya,Tidak,Gelap,Tidak,121.65,Digital,0
+T040,Kendari,Jl. Kelurahan Kp. Salo,-3.9686972,122.5894448,Pinggir Jalan,Sedang,Ya,Tidak,Gelap,Tidak,203.01,Digital,0
+T041,Kendari,Jl. R. E. Martadinata,-3.9606915,122.6169587,Pinggir Jalan,Sedang,Ya,Tidak,Gelap,Tidak,2221.13,Digital,0
+T042,Kendari,Jl. DR. Moh. Hatta,-3.9684546,122.5733114,Komersial,Lebar,Ya,Tidak,Kurang,Ya,778.55,Digital,1
+T043,Baruga,Jl. Brigjen Katamso,-4.044102,122.4910221,Pinggir Jalan,Lebar,Ya,Tidak,Kurang,Ya,1423.51,Digital,0
+T044,Baruga,Jl. Poros Bandara Haluoleo,-4.0300928,122.4989019,Pinggir Jalan,Lebar,Ya,Tidak,Terang,Ya,365.27,Digital,1
+T045,Baruga,Jl. KS Tubun,-4.0502633,122.5063729,Pinggir Jalan,Lebar,Ya,Tidak,Kurang,Ya,2140.84,Digital,0
+T046,Baruga,"Kendari, South East Sulawesi",-4.0374499,122.5054559,Pinggir Jalan,Sedang,Ya,Ya,Gelap,Ya,995.57,Digital,1
+T047,Baruga,Jl. Bumi Praja,-4.03382,122.5118916,Pinggir Jalan,Lebar,Tidak,Tidak,Terang,Ya,1586.72,Digital,0
+T048,Baruga,Villa Ranomeeto Jl. Simbo,-4.02509,122.4640996,Pinggir Jalan,Lebar,Tidak,Tidak,Gelap,Ya,3821.87,Digital,1
+T049,Baruga,Jl. DI Panjaitan,-4.0190417,122.4998359,Lahan Kosong,Lebar,Ya,Tidak,Terang,Ya,326.3,Digital,0
+T050,Baruga,Jl. H. Lamuse,-4.0228288,122.5107495,Pinggir Jalan,Sedang,Ya,Tidak,Terang,Ya,997.03,Digital,1
+T051,Kendari Barat,Jl. Dr. Sam Ratulangi,-3.9615699,122.5292301,Pinggir Jalan,Lebar,Ya,Tidak,Terang,Ya,1082.19,Digital,0
+T052,Kendari Barat,Jl. Diponegoro,-3.9690091,122.5749405,Komersial,Lebar,Ya,Tidak,Kurang,Ya,588.99,Digital,1
+T053,Kendari Barat,Jl. Layang,-3.9699479,122.572362,Lahan Kosong,Sedang,Ya,Tidak,Kurang,Tidak,864.4,Digital,0
+T054,Kendari Barat,Jl. Bunga Kamboja,-3.9655757,122.5231955,Pinggir Jalan,Lebar,Ya,Tidak,Kurang,Ya,707.77,Digital,1
+T055,Kendari Barat,Jl. Bunga Kemuning,-3.9640691,122.53689,Lahan Kosong,Sedang,Ya,Tidak,Gelap,Tidak,268.68,Digital,0
+T056,Kendari Barat,Jl. Bunga Sedap Malam,-3.9659075,122.544066,Lahan Kosong,Sedang,Ya,Tidak,Gelap,Tidak,671.08,Digital,1
+T057,Nambo,Jl. Abdul Rahman,-3.9916017,122.6124133,Lahan Kosong,Lebar,Ya,Tidak,Gelap,Ya,1297.51,Digital,1
+T058,Nambo,Jl. Garuda,-3.9971493,122.6105617,Lahan Kosong,Lebar,Ya,Tidak,Gelap,Ya,836.99,Digital,1
+T059,Nambo,Jl. Maleo,-3.9969024,122.6023094,Lahan Kosong,Sedang,Ya,Tidak,Kurang,Ya,1603.54,Digital,0
+T060,Nambo,Lrg. Kantor Lurah Petoaha,-3.9876885,122.6028548,Lahan Kosong,Sedang,Tidak,Tidak,Gelap,Tidak,1208.9,Digital,0
+T061,Nambo,Jl. Poros Kdi.- Moramo,-4.0051111,122.6405408,Lahan Kosong,Sedang,Tidak,Tidak,Gelap,Ya,2791.89,Digital,1
+T062,Nambo,Jl. Abeli,-3.9957441,122.6058802,Pinggir Jalan,Lebar,Ya,Tidak,Kurang,Ya,1326.25,Digital,0
+T063,Abeli,Lrg. Bunga Kuning,-3.9881435,122.5873098,Pinggir Jalan,Sedang,Ya,Tidak,Gelap,Ya,697.34,Digital,1
+T064,Abeli,Lapulu,-3.9838189,122.5818991,Lahan Kosong,Sedang,Ya,Tidak,Gelap,Ya,133.77,Digital,1
+T065,Abeli,Jl. Garuda,-3.9975612,122.6107834,Lahan Kosong,Lebar,Ya,Ya,Kurang,Ya,786.29,Digital,0
+T066,Abeli,Jl. Pendidikan,-3.9989137,122.5994937,Pemukiman,Sedang,Ya,Tidak,Kurang,Ya,1826.04,Digital,1
+T067,Abeli,Jl. Maleo,-3.9967358,122.6023862,Lahan Kosong,Sedang,Ya,Tidak,Kurang,Ya,1603.57,Digital,0
+T068,Abeli,Jl. Abeli,-3.9931213,122.5946138,Pinggir Jalan,Lebar,Ya,Tidak,Kurang,Ya,1667.75,Digital,0
+T069,Abeli,Lapulu,-3.9840335,122.5851091,Pinggir Jalan,Kecil,Ya,Tidak,Kurang,Tidak,233.78,Digital,1
+T070,Abeli,Lapulu,-3.9831627,122.5847071,Pinggir Jalan,Sedang,Ya,Tidak,Kurang,Ya,186.21,Digital,1
+T071,Abeli,Jl. H. Banawula Sin Apoy,-3.9900689,122.571982,Lahan Kosong,Lebar,Ya,Tidak,Kurang,Ya,485.8,Digital,1
+T072,Abeli,Talia,-3.9864663,122.5953036,Lahan Kosong,Sedang,Ya,Tidak,Gelap,Ya,1396.5,Digital,0
+T073,Abeli,Talia,-3.9898114,122.5928953,Pinggir Jalan,Lebar,Tidak,Tidak,Gelap,Ya,1295.64,Digital,0
+T074,Abeli,Jl. Samudra,-3.9836689,122.5789031,Pinggir Jalan,Lebar,Ya,Tidak,Kurang,Ya,462.12,Digital,0
+T075,Wua-Wua,Jl. Poros Bandara Haluoleo,-4.0094802,122.5093449,Pinggir Jalan,Lebar,Tidak,Tidak,Terang,Ya,1238.17,Digital,1
+T076,Wua-Wua,Bonggoeya,-4.0072038,122.506878,Pinggir Jalan,Kecil,Ya,Tidak,Kurang,Tidak,1067.1,Digital,1
+T077,Wua-Wua,Jl. Gersamata,-3.9935248,122.4996797,Lahan Kosong,Kecil,Ya,Tidak,Kurang,Tidak,757.4,Digital,0
+T078,Wua-Wua,Mataiwoi,-3.9879668,122.4975043,Lahan Kosong,Sedang,Ya,Tidak,Kurang,Tidak,355.31,Digital,1
+T079,Wua-Wua,Wua-wua,-3.9913162,122.4832662,Lahan Kosong,Lebar,Tidak,Ya,Gelap,Ya,1072.7,Digital,1
+T080,Wua-Wua,Jl. Tunggala,-4.0018503,122.4913422,Pinggir Jalan,Lebar,Ya,Tidak,Kurang,Ya,1252.34,Digital,0
+T081,Wua-Wua,Jl. Jend. Ahmad Yani,-4.0073609,122.498671,Pinggir Jalan,Lebar,Ya,Tidak,Terang,Ya,984.18,Digital,0
+T082,Puuwatu,Jl. Lawata,-3.9625216,122.5100827,Pinggir Jalan,Lebar,Ya,Tidak,Terang,Ya,1256.49,Digital,1

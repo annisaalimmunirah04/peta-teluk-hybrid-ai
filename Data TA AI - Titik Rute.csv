@@ -1,0 +1,20 @@
+node_id,nama_titik,kategori,latitude,longitude
+START,Kantor DLHK Kendari,Start,-3.975232966,122.5077879
+T001,Jl.Lasitarda (Kambu),Sampah Liar,-4.008309,122.531295
+T002,Jl.Lasitarda (Kambu),Sampah Liar,-4.0065,122.53047
+T003,Lorong Maaleo (Kambu),Sampah Liar,-4.001147,122.528893
+T004,Jl.Jend Ah Nasution (Kambu),Sampah Liar,-4.001567,122.531504
+T010,Anduonohu (Poasia),Sampah Liar,-4.000075,122.540891
+T011,Anduonohu (Poasia),Sampah Liar,-3.99962,122.540803
+T012,Jl.Bunggasi (Poasia),Sampah Liar,-3.998679,122.548651
+T014,Jl.Kijang (Poasia),Sampah Liar,-4.005553,122.549288
+T015,Jl.Kijang (Poasia),Sampah Liar,-4.006013,122.549246
+T016,Jl.Kijang (Poasia),Sampah Liar,-4.008197,122.549578
+T022,Anduonohu (Poasia),Sampah Liar,-4.015593,122.541222
+T025,Jl. Kalenggo (Kadia),Sampah Liar,-3.98754,122.514334
+T026,Jl. Sao sao (Kadia),Sampah Liar,-3.990114,122.509466
+T028,Jl. Pattimura (Puuwatu),Sampah Liar,-3.965808,122.479841
+T030,Punggolaka (Puuwatu),Sampah Liar,-3.95976,122.49954
+T031,Jl Tapak Kuda (Mandonga),Sampah Liar,-3.974275,122.525911
+T034,Jl Suprapto (Mandonga),Sampah Liar,-3.961057,122.51185
+GOAL,TPA Puuwatu,Goal,-3.987784345,122.4692215
